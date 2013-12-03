@@ -7,3 +7,5 @@ This section goes through ways to use SSA to maintain a high level of security f
 3. Use supported wrappers or drivers. Yes, you can develop your own wrapper from api.supersimpleauth.com and we encourage you to experiment. However be hesitant when using a wrapper or driver that is not officially available from supersimpleauth.com. If you have an awesome driver you would like people to use let us know, we will be happy to try it out, and if it meets a nice level of quality we will be more than happy to make it an official driver or wrapper.  
 
 4. Please validate the AuthToken. An AuthToken is created when a user is authenticated on your domain. You can validate this on each request by calling the validate method from the web api or one of the wrappers. Yes, it may have a bit of overhead, but we will do our best to make SSA high performance and this is our goal. 
+
+5. Encrypt domain key in config files, each framework has different ways of encrypting sensitive configuration s. Look into your framework of choice and please follow the framework guidelines. 
