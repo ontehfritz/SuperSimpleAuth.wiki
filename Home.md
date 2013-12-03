@@ -4,4 +4,5 @@ Welcome to the SSA (SuperSimpleAuth) wiki!
 
 1. [Exploits](https://github.com/fritzcoder/SuperSimpleAuth/wiki/Exploits)
 2. [Quick Start](https://github.com/fritzcoder/SuperSimpleAuth/wiki/Quick-Start-guide-to-using-SSA)
+3. 
 
