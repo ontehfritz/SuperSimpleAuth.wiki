@@ -1,6 +1,6 @@
 > You must use SSL on the website or application using SSA
 
-1. Go to https://www.supersimpleauth.com/ sign up for an account
+1. Go to https://www.authenticate.technology/ sign up for an account
 
 2. Create a domain, a domain in SSA (Super Simple Auth) is an organization of roles, claims, and users. No roles or claims need to be created to use SSA, these are extra features to give you more control over authorization in your applications. Multiple applications can use one domain. **It very important to keep your domain key private. **
 
